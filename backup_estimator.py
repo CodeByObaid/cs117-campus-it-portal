@@ -28,6 +28,12 @@ def main():
 
     print(f"Total size: {total_mb:.2f} MB")
     print(f"Estimated time: {seconds:.2f} seconds")
+    if seconds >= 60:
+        # Round once before splitting so 59.999 seconds carries into a minute.
+        hours, remainder = divmod(round(seconds, 2), 3600)
+        minutes, remaining_seconds = divmod(remainder, 60)
+        print(f"Duration: {int(hours)}h {int(minutes)}m {remaining_seconds:.2f}s")
+
     if total_mb <= available_mb:
         print("Backup fits.")
         remaining_mb = available_mb - total_mb
