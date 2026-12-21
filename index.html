@@ -1,36 +1,94 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="data:,">
-  <title>Campus Help Desk | Computer Lab A</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Help Desk | Campus IT</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="portal.js" defer></script>
 </head>
 <body>
-<header><strong><span>✳</span> Campus Help Desk</strong> Computer Lab A</header>
+<header><div class="wrap row">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-6 10 6H2zm3 3v7m4.7-7v7m4.6-7v7m4.7-7v7M2 21h20"/></svg> Campus IT</a>
+  <nav aria-label="Main">
+    <a href="./" aria-current="page">Help Desk</a>
+    <button data-open="devices">Devices</button>
+    <button data-open="backup">Backup</button>
+    <button data-open="tickets">My tickets</button>
+  </nav>
+  <span class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Computer Lab A</span>
+</div></header>
 <main>
-  <section>
-    <small>DEVICE SUPPORT</small>
-    <h1>Report a lab<br>problem.</h1>
-    <p>Having trouble with a computer, printer or Wi-Fi? Send a short report to the lab team.</p>
-    <ol>
-      <li>Find the device ID on the equipment label.</li>
-      <li>Describe what happened and when. Include the exact error message if you can.</li>
-      <li>Email the details or show them to the attendant at the front desk.</li>
-    </ol>
+  <section class="hero">
+    <div class="wrap">
+      <div class="intro">
+        <h1>Campus<br> Help Desk</h1>
+        <p>Get help with lab equipment, check device availability, or plan your next backup.</p>
+        <div class="buttons">
+          <button class="primary" data-open="report"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg> Report an issue</button>
+          <button class="link" data-open="devices">Browse devices <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <img src="workstation.svg" alt="Silver workstation with a blue wave wallpaper">
+    </div>
   </section>
-  <aside>
-    <small>SAMPLE REPORT</small>
-    <h2>D203 · Printer</h2>
-    <p>Lab A, 10:15 am</p>
-    <p>The printer says “Paper jam” after I press Print. My document is still in the queue.</p>
-    <a href="mailto:helpdesk@example.org?subject=Lab%20A%20device%20issue">Open email draft ↗</a>
-    <address>helpdesk@example.org</address>
-    <small>Demo address only. Use fictional details.</small>
-  </aside>
+  <section class="wrap tools">
+    <h2>Lab tools</h2>
+    <div class="cards">
+      <button data-open="tickets"><span class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v5a3 3 0 0 0 0 6v5H3v-5a3 3 0 0 0 0-6zM14 5v2m0 4v2m0 4v2"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span><strong>My tickets</strong>Review reports saved on this browser.</button>
+      <button data-open="devices"><span class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17H2V4h18v4M7 17v3m-3 0h6M14 10h8v11h-8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span><strong>Device directory</strong>Find lab equipment and check its status.</button>
+      <button data-open="backup"><span class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a5 5 0 0 1-1-9.9A7 7 0 0 1 18.5 8 5 5 0 0 1 18 18h-1M12 21V10m-4 4 4-4 4 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span><strong>Backup estimator</strong>Calculate transfer time and storage needs.</button>
+    </div>
+  </section>
 </main>
-<footer>Keep passwords and personal records out of your report.</footer>
+<footer class="wrap row"><span>CS-117 · Computer Lab A</span><span>Demo portal · Fictional data only</span></footer>
+<dialog id="report" aria-labelledby="report-title">
+  <div class="panel">
+    <div class="row"><h2 id="report-title">Report an issue</h2><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p>Use the ID on the device label and include the time and any error message. For Wi-Fi, enter your seat number.</p>
+<form id="request">
+  <div class="pair">
+    <label>Device ID<input id="device" required maxlength="20" pattern="[A-Za-z0-9][A-Za-z0-9.\-]*" placeholder="D203"></label>
+    <label>Issue type<select id="issue"><option>Computer</option><option>Printer</option><option>Wi-Fi</option><option>Software</option><option>Other</option></select></label>
+  </div>
+  <label>Description<textarea id="details" rows="4" required maxlength="500" placeholder="What happened?"></textarea></label>
+  <button type="button" id="example" class="link">Use example</button>
+  <p>Use fictional details only. Demo tickets stay in this browser and won’t reach campus staff.</p>
+  <button class="primary">Save demo ticket</button>
+</form>
+  </div>
+</dialog>
+<dialog id="tickets" aria-labelledby="tickets-title">
+  <div class="panel">
+    <div class="row"><h2 id="tickets-title">My tickets</h2><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p>Saved on this browser only. Use the draft to prepare a message for the fictional address helpdesk@example.org.</p>
+<div id="saved"></div><button class="primary" data-open="report">Report an issue</button>
+  </div>
+</dialog>
+<dialog id="devices" aria-labelledby="devices-title">
+  <div class="panel">
+    <div class="row"><h2 id="devices-title">Device directory</h2><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p>Search by ID or device type. Select a device to report an issue.</p>
+<div class="pair"><label>Search<input id="search" type="search" placeholder="Printer or D203"></label>
+<label>Status<select id="status"><option>All</option><option>Active</option><option>Repair</option><option>Spare</option></select></label></div>
+<div id="inventory" aria-live="polite"></div>
+  </div>
+</dialog>
+<dialog id="backup" aria-labelledby="backup-title">
+  <div class="panel">
+    <div class="row"><h2 id="backup-title">Backup estimator</h2><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p>Enter each file size in MB, separated by commas. The estimate assumes a constant transfer speed.</p>
+<form id="estimate">
+  <label>File sizes (MB)<input id="sizes" required value="250, 500" maxlength="1000"></label>
+  <div class="pair">
+    <label>Free space (GB)<input id="space" type="number" step="any" required value="1"></label>
+    <label>Speed (Mbps)<input id="speed" type="number" step="any" required value="100"></label>
+  </div>
+  <button class="primary">Calculate</button>
+  <output id="result" aria-live="polite"></output>
+</form>
+  </div>
+</dialog>
 </body>
 </html>
-

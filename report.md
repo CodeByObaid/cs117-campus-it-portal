@@ -2,11 +2,11 @@
 
 ## 1. Design
 
-Students can copy the sample printer report and replace the device ID, time and symptom. The front desk offers a fallback if email is unavailable. A static page needs no login, and a separate stylesheet keeps the instructions easy to edit.
+I used Google Stitch to plan a campus portal with a single reporting button and separate tools for saved tickets, devices and backups. Selecting a device fills in its ID so students can avoid typing errors. Reports stay in the browser and can be copied or opened as email drafts. The directory reads the cleaned CSV and the browser estimator follows the Python formulas.
 
 ## 2. Browser evidence
 
-Chrome received **200 OK** for the page and stylesheet at http://localhost:8000/.
+During the initial page test, Chrome received **200 OK** for the page and stylesheet at http://localhost:8000/.
 
 ![Network panel showing two successful requests](evidence/200.png)
 
@@ -49,4 +49,4 @@ Keep the working SQLite database on the staff computer for offline use. After cl
 
 ## 6. Problem and improvement
 
-Chrome automatically requested a missing favicon, which made the intended 404 harder to identify. I set an empty inline icon and reloaded. Only the deliberate test failed. Next, I would add a button that copies the report template for students without an email application.
+Chrome automatically requested a missing favicon, which made the intended 404 harder to identify. I set an empty inline icon and reloaded. Only the deliberate test failed. The portal now shows longer estimates in minutes and hours, as suggested during peer review.
