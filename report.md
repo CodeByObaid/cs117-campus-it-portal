@@ -2,11 +2,11 @@
 
 ## 1. Design
 
-Students can copy the sample printer report and replace the device ID, time and symptom. The front desk offers a fallback if email is unavailable. A static page needs no login, and a separate stylesheet keeps the instructions easy to edit.
+I adapted a Google Stitch layout with a form and a worked example. Students can load the printer example, edit it, then copy the report or open an email draft. The front desk offers a fallback if email is unavailable. A static page needs no login, and a separate stylesheet keeps the instructions easy to edit.
 
 ## 2. Browser evidence
 
-Chrome received **200 OK** for the page and stylesheet at http://localhost:8000/.
+During the initial page test, Chrome received **200 OK** for the page and stylesheet at http://localhost:8000/.
 
 ![Network panel showing two successful requests](evidence/200.png)
 
@@ -49,4 +49,4 @@ Keep the working SQLite database on the staff computer for offline use. After cl
 
 ## 6. Problem and improvement
 
-Chrome automatically requested a missing favicon, which made the intended 404 harder to identify. I set an empty inline icon and reloaded. Only the deliberate test failed. Next, I would add a button that copies the report template for students without an email application.
+Chrome automatically requested a missing favicon, which made the intended 404 harder to identify. I set an empty inline icon and reloaded. Only the deliberate test failed. Next, I would show longer backup estimates in minutes and hours, as suggested during peer review.

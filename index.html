@@ -3,34 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="data:,">
   <title>Campus Help Desk | Computer Lab A</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
+  <script defer src="report.js"></script>
 </head>
 <body>
-<header><strong><span>✳</span> Campus Help Desk</strong> Computer Lab A</header>
-<main>
-  <section>
-    <small>DEVICE SUPPORT</small>
-    <h1>Report a lab<br>problem.</h1>
-    <p>Having trouble with a computer, printer or Wi-Fi? Send a short report to the lab team.</p>
-    <ol>
-      <li>Find the device ID on the equipment label.</li>
-      <li>Describe what happened and when. Include the exact error message if you can.</li>
-      <li>Email the details or show them to the attendant at the front desk.</li>
-    </ol>
+<header><div class="wrap row">
+  <strong><svg aria-hidden="true" class="shrink-0" fill="none" height="28" viewBox="0 0 28 28" width="28" xmlns="http://www.w3.org/2000/svg">
+<rect class="fill-secondary-container" height="28" rx="8" width="28"></rect>
+<path d="M7.5 15.5V14C7.5 10.4101 10.4101 7.5 14 7.5C17.5899 7.5 20.5 10.4101 20.5 14V15.5" stroke="#153B2E" stroke-linecap="round" stroke-width="2"></path>
+<rect fill="#153B2E" height="6" rx="1.75" width="3.5" x="6" y="14"></rect>
+<rect fill="#153B2E" height="6" rx="1.75" width="3.5" x="18.5" y="14"></rect>
+<path d="M20 19.5C20 21.1569 18.6569 22.5 17 22.5H14.5" stroke="#FC7361" stroke-linecap="round" stroke-width="2"></path>
+<circle cx="14" cy="22.5" fill="#FC7361" r="1.25"></circle>
+</svg> Campus Help Desk</strong>
+  <span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Computer Lab A</span>
+</div></header>
+<main class="wrap">
+  <section class="hero row">
+    <div>
+      <h1>Report a lab problem</h1>
+      <p>Printer jammed or computer acting up? Tell the lab team what happened.</p>
+    </div>
+    <div aria-hidden="true" class="art"><svg fill="none" height="124" viewBox="0 0 172 124" width="172" xmlns="http://www.w3.org/2000/svg">
+<!-- Decorative stars -->
+<path d="M22 28L24.2 33.8L30 36L24.2 38.2L22 44L19.8 38.2L14 36L19.8 33.8L22 28Z" fill="#FC7361"></path>
+<path d="M148 18L149.6 22.4L154 24L149.6 25.6L148 30L146.4 25.6L142 24L146.4 22.4L148 18Z" fill="#153B2E" fill-opacity="0.35"></path>
+<circle cx="152" cy="88" fill="#FC7361" fill-opacity="0.7" r="3"></circle>
+<!-- Curly cable -->
+<path d="M126 98C136 98 138 108 130 112C122 116 128 122 138 120C148 118 152 108 160 110" stroke="#153B2E" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Monitor stand -->
+<path d="M72 96H100L106 108H66L72 96Z" fill="#FBF9F4" stroke="#153B2E" stroke-linejoin="round" stroke-width="2.5"></path>
+<rect fill="#153B2E" height="6" rx="3" width="56" x="58" y="108"></rect>
+<!-- Retro computer body -->
+<rect fill="#FBF9F4" height="68" rx="10" stroke="#153B2E" stroke-width="2.5" width="84" x="44" y="28"></rect>
+<!-- Screen -->
+<rect fill="#E4F4EA" height="46" rx="6" stroke="#153B2E" stroke-width="2" width="68" x="52" y="36"></rect>
+<!-- Smiling face on screen -->
+<circle cx="74" cy="54" fill="#153B2E" r="3"></circle>
+<circle cx="98" cy="54" fill="#153B2E" r="3"></circle>
+<path d="M77 65C80.5 69.5 91.5 69.5 95 65" stroke="#153B2E" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Rosy cheeks -->
+<ellipse cx="67" cy="61" fill="#FC7361" fill-opacity="0.5" rx="3.5" ry="2"></ellipse>
+<ellipse cx="105" cy="61" fill="#FC7361" fill-opacity="0.5" rx="3.5" ry="2"></ellipse>
+<!-- Coral support headphones -->
+<path d="M38 56V50C38 25.6995 57.6995 10 86 10C114.301 10 134 25.6995 134 50V56" stroke="#FC7361" stroke-linecap="round" stroke-width="4.5"></path>
+<rect fill="#FC7361" height="24" rx="6.5" stroke="#153B2E" stroke-width="2.5" width="13" x="31" y="48"></rect>
+<rect fill="#FC7361" height="24" rx="6.5" stroke="#153B2E" stroke-width="2.5" width="13" x="128" y="48"></rect>
+<!-- Mic boom -->
+<path d="M134 70C134 80 124 85 112 85" stroke="#153B2E" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="110" cy="85" fill="#FC7361" r="3.5" stroke="#153B2E" stroke-width="2"></circle>
+</svg></div>
   </section>
-  <aside>
-    <small>SAMPLE REPORT</small>
-    <h2>D203 · Printer</h2>
-    <p>Lab A, 10:15 am</p>
-    <p>The printer says “Paper jam” after I press Print. My document is still in the queue.</p>
-    <a href="mailto:helpdesk@example.org?subject=Lab%20A%20device%20issue">Open email draft ↗</a>
-    <address>helpdesk@example.org</address>
-    <small>Demo address only. Use fictional details.</small>
-  </aside>
+  <div class="columns">
+    <form>
+      <div class="fields">
+        <label>Device ID
+          <input id="device" required maxlength="20" pattern="[A-Za-z0-9][A-Za-z0-9.\-]*" title="Use letters, numbers, dots or hyphens." placeholder="e.g. D203">
+        </label>
+        <label>Issue type
+          <select id="issue" required>
+            <option value="">Select an issue</option>
+            <option>Printer</option><option>Hardware</option><option>Software</option>
+            <option>Network / Wi-Fi</option><option>Other</option>
+          </select>
+        </label>
+      </div>
+      <label>Problem description
+        <textarea id="details" required maxlength="500" rows="4" placeholder="What happened? Include the time and any error message."></textarea>
+      </label>
+      <p class="privacy"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 10H19V21H5ZM8 10V7a4 4 0 1 1 8 0v3M12 15v2"/></svg> Leave out passwords and personal records.</p>
+      <div class="actions">
+        <button type="submit"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 4H22V20H2ZM2 5l10 8L22 5"/></svg> Open email draft</button>
+        <button id="copy" type="submit"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 9H21V21H9ZM5 15H3V3H15V5"/></svg> Copy report</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <textarea id="manual" aria-label="Report to copy" readonly hidden></textarea>
+      <p class="demo">Demo only. Drafts use the fictional address <b>helpdesk@example.org</b>.</p>
+    </form>
+    <aside>
+      <h2>How it works</h2>
+      <ol>
+        <li><b>Find the device ID</b><p>Look for the label on the computer or printer.</p></li>
+        <li><b>Describe the issue</b><p>Choose a category and explain what went wrong.</p></li>
+        <li><b>Send or copy</b><p>Review the draft in your email app or show the copied report at the front desk.</p></li>
+      </ol>
+      <section class="example">
+        <div class="row"><span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 9V3H18V9M6 17H2V9H22V17H18M6 14H18V21H6Z"/></svg> Sample report</span><button id="example">Use example</button></div>
+        <b>D203 · Printer</b>
+        <p id="sample">At 10:15 am, the printer displayed “Paper jam”. Paper is stuck in the main tray and the status light is blinking.</p>
+      </section>
+    </aside>
+  </div>
 </main>
-<footer>Keep passwords and personal records out of your report.</footer>
 </body>
 </html>
-
