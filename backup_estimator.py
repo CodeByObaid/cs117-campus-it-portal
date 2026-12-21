@@ -30,9 +30,14 @@ def main():
     print(f"Estimated time: {seconds:.2f} seconds")
     if total_mb <= available_mb:
         print("Backup fits.")
+        remaining_mb = available_mb - total_mb
+        print(f"Space left: {remaining_mb:.2f} MB")
+        if remaining_mb < available_mb * 0.10:
+            print("Warning: less than 10% of the available space will remain.")
     else:
         print(f"Backup does not fit. Need {total_mb - available_mb:.2f} MB more.")
 
 
 if __name__ == "__main__":
     main()
+
