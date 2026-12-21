@@ -3,99 +3,97 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Campus Help Desk | Computer Lab A</title>
+  <title>Labline | Campus Help Desk</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
   <script defer src="report.js"></script>
 </head>
 <body>
-<header><div class="wrap row">
-  <strong><svg aria-hidden="true" class="shrink-0" fill="none" height="28" viewBox="0 0 28 28" width="28" xmlns="http://www.w3.org/2000/svg">
-<rect class="fill-secondary-container" height="28" rx="8" width="28"></rect>
-<path d="M7.5 15.5V14C7.5 10.4101 10.4101 7.5 14 7.5C17.5899 7.5 20.5 10.4101 20.5 14V15.5" stroke="#153B2E" stroke-linecap="round" stroke-width="2"></path>
-<rect fill="#153B2E" height="6" rx="1.75" width="3.5" x="6" y="14"></rect>
-<rect fill="#153B2E" height="6" rx="1.75" width="3.5" x="18.5" y="14"></rect>
-<path d="M20 19.5C20 21.1569 18.6569 22.5 17 22.5H14.5" stroke="#FC7361" stroke-linecap="round" stroke-width="2"></path>
-<circle cx="14" cy="22.5" fill="#FC7361" r="1.25"></circle>
-</svg> Campus Help Desk</strong>
-  <span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Computer Lab A</span>
-</div></header>
-<main class="wrap">
-  <section class="hero row">
-    <div>
-      <h1>Report a lab problem</h1>
-      <p>Printer jammed or computer acting up? Tell the lab team what happened.</p>
-    </div>
-    <div aria-hidden="true" class="art"><svg fill="none" height="124" viewBox="0 0 172 124" width="172" xmlns="http://www.w3.org/2000/svg">
-<!-- Decorative stars -->
-<path d="M22 28L24.2 33.8L30 36L24.2 38.2L22 44L19.8 38.2L14 36L19.8 33.8L22 28Z" fill="#FC7361"></path>
-<path d="M148 18L149.6 22.4L154 24L149.6 25.6L148 30L146.4 25.6L142 24L146.4 22.4L148 18Z" fill="#153B2E" fill-opacity="0.35"></path>
-<circle cx="152" cy="88" fill="#FC7361" fill-opacity="0.7" r="3"></circle>
-<!-- Curly cable -->
-<path d="M126 98C136 98 138 108 130 112C122 116 128 122 138 120C148 118 152 108 160 110" stroke="#153B2E" stroke-linecap="round" stroke-width="2.5"></path>
-<!-- Monitor stand -->
-<path d="M72 96H100L106 108H66L72 96Z" fill="#FBF9F4" stroke="#153B2E" stroke-linejoin="round" stroke-width="2.5"></path>
-<rect fill="#153B2E" height="6" rx="3" width="56" x="58" y="108"></rect>
-<!-- Retro computer body -->
-<rect fill="#FBF9F4" height="68" rx="10" stroke="#153B2E" stroke-width="2.5" width="84" x="44" y="28"></rect>
-<!-- Screen -->
-<rect fill="#E4F4EA" height="46" rx="6" stroke="#153B2E" stroke-width="2" width="68" x="52" y="36"></rect>
-<!-- Smiling face on screen -->
-<circle cx="74" cy="54" fill="#153B2E" r="3"></circle>
-<circle cx="98" cy="54" fill="#153B2E" r="3"></circle>
-<path d="M77 65C80.5 69.5 91.5 69.5 95 65" stroke="#153B2E" stroke-linecap="round" stroke-width="2.5"></path>
-<!-- Rosy cheeks -->
-<ellipse cx="67" cy="61" fill="#FC7361" fill-opacity="0.5" rx="3.5" ry="2"></ellipse>
-<ellipse cx="105" cy="61" fill="#FC7361" fill-opacity="0.5" rx="3.5" ry="2"></ellipse>
-<!-- Coral support headphones -->
-<path d="M38 56V50C38 25.6995 57.6995 10 86 10C114.301 10 134 25.6995 134 50V56" stroke="#FC7361" stroke-linecap="round" stroke-width="4.5"></path>
-<rect fill="#FC7361" height="24" rx="6.5" stroke="#153B2E" stroke-width="2.5" width="13" x="31" y="48"></rect>
-<rect fill="#FC7361" height="24" rx="6.5" stroke="#153B2E" stroke-width="2.5" width="13" x="128" y="48"></rect>
-<!-- Mic boom -->
-<path d="M134 70C134 80 124 85 112 85" stroke="#153B2E" stroke-linecap="round" stroke-width="2.5"></path>
-<circle cx="110" cy="85" fill="#FC7361" r="3.5" stroke="#153B2E" stroke-width="2"></circle>
-</svg></div>
-  </section>
-  <div class="columns">
-    <form>
-      <div class="fields">
-        <label>Device ID
-          <input id="device" required maxlength="20" pattern="[A-Za-z0-9][A-Za-z0-9.\-]*" title="Use letters, numbers, dots or hyphens." placeholder="e.g. D203">
-        </label>
-        <label>Issue type
-          <select id="issue" required>
-            <option value="">Select an issue</option>
-            <option>Printer</option><option>Hardware</option><option>Software</option>
-            <option>Network / Wi-Fi</option><option>Other</option>
-          </select>
-        </label>
-      </div>
-      <label>Problem description
-        <textarea id="details" required maxlength="500" rows="4" placeholder="What happened? Include the time and any error message."></textarea>
-      </label>
-      <p class="privacy"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 10H19V21H5ZM8 10V7a4 4 0 1 1 8 0v3M12 15v2"/></svg> Leave out passwords and personal records.</p>
-      <div class="actions">
-        <button type="submit"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 4H22V20H2ZM2 5l10 8L22 5"/></svg> Open email draft</button>
-        <button id="copy" type="submit"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 9H21V21H9ZM5 15H3V3H15V5"/></svg> Copy report</button>
-      </div>
-      <p id="feedback" role="status"></p>
-      <textarea id="manual" aria-label="Report to copy" readonly hidden></textarea>
-      <p class="demo">Demo only. Drafts use the fictional address <b>helpdesk@example.org</b>.</p>
-    </form>
-    <aside>
-      <h2>How it works</h2>
-      <ol>
-        <li><b>Find the device ID</b><p>Look for the label on the computer or printer.</p></li>
-        <li><b>Describe the issue</b><p>Choose a category and explain what went wrong.</p></li>
-        <li><b>Send or copy</b><p>Review the draft in your email app or show the copied report at the front desk.</p></li>
-      </ol>
-      <section class="example">
-        <div class="row"><span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 9V3H18V9M6 17H2V9H22V17H18M6 14H18V21H6Z"/></svg> Sample report</span><button id="example">Use example</button></div>
-        <b>D203 · Printer</b>
-        <p id="sample">At 10:15 am, the printer displayed “Paper jam”. Paper is stuck in the main tray and the status light is blinking.</p>
-      </section>
-    </aside>
+<header>
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 13 10"><path fill-rule="evenodd" d="M2 0h1v1H2zm8 0h1v1h-1zM3 1h1v1H3zm6 0h1v1H9zM2 2h9v1h1v2h1v3h-2V6h-1v2H3V6H2v2H0V5h1V3h1zM3 4v2h2V4zm5 0v2h2V4zM3 8v1H1v1h3V8zm6 0v2h3V9h-2V8z"/></svg>Labline</div>
+  <div class="poster">
+    <h1>Campus<br>Help Desk<span>.</span></h1>
+    <svg class="workstation" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 108" shape-rendering="crispEdges">
+<defs>
+ <pattern id="dots" width="2" height="2" patternUnits="userSpaceOnUse"><path fill="#9990d0" d="M0 0h1v1H0zM1 1h1v1H1z"/></pattern>
+ <pattern id="keys" width="5" height="3" patternUnits="userSpaceOnUse"><path fill="#343044" d="M0 0h4v2H0z"/></pattern>
+ <path id="spark" d="M0-6h1v4h2v1h3v2H3v1H1v4h-2V2h-2V1h-3v-2h3v-1h2v-4h1z"/>
+</defs>
+<g fill="#211c3a">
+<!-- desktop shadows and coiled cords -->
+<path fill="url(#dots)" d="M9 80h146v4H9zM36 85h96v4H36zM30 98h92v4H30zM125 94h25v4h-25z"/>
+<path fill="none" stroke="#211c3a" stroke-width="1.6" d="M117 73h17v-5h11v-5h11v12h-16v5h-5v9M49 75H36v6h9v6"/>
+<!-- ceramic pot and leafy succulent -->
+<path d="M9 64h11v-4h-6v-3h-4v-4H7V41h7v3h4v4h3V35h3v-4h6v3h3v13h6v8h-3v4h-5v5h6v7h-3v9H12v-9H9z"/>
+<path fill="#51b982" d="M10 44h3v3h4v4h3v4h3v5h-3v-3h-5v-3h-3v-4h-2zM24 37h2v-3h3v3h1v11h-3v6h-3zM26 58h3v-5h3v-3h5v4h-3v3h-4v4h-4z"/>
+<path fill="#b9f491" d="M24 37h2v-3h2v6h-2v6h-2zM10 44h3v5h-3z"/>
+<path fill="#ff916f" d="M11 66h24v3H11zM14 71h18v7H14z"/>
+<path fill="#d16461" d="M29 66h6v3h-6zM26 71h6v7h-6z"/>
+<path fill="#ffe1ae" d="M13 66h9v2h-9zM16 72h2v4h-2z"/>
+<!-- CRT enclosure -->
+<path d="M47 7h64v2h5v2h4v3h3v44h-3v3h-5v2h-7v3h17v15H39V66h17v-3h-9v-2h-3v-3h-2V12h2V9h3z"/>
+<path fill="#aba6bd" d="M108 11h7v2h3v3h3v40h-3v3h-9zM58 62h48v4H58z"/>
+<path fill="#fbf5dc" d="M48 9h61v2h3v3h2v42h-2v3h-3v2H48v-2h-2v-3h-2V14h2v-3h2z"/>
+<path fill="white" d="M48 9h60v2H48zM44 14h2v37h-2z"/>
+<path fill="#d5cfd0" d="M46 56h64v-2h2V14h2v42h-2v3h-3v2H48v-2h-2z"/>
+<path d="M52 14h54v2h3v3h1v30h-2v3h-3v1H52v-2h-3v-3h-1V19h2v-3h2z"/>
+<path fill="#5230c3" d="M53 17h51v2h3v29h-3v2H53v-2h-2V20h2z"/>
+<path fill="#714bff" d="M55 19h47v2h3v26h-3v2H55v-2h-3V22h3z"/>
+<path fill="#a799ff" d="M55 22h9v2h-6v3h-3z"/>
+<g class="face"><path fill="#fffbdf" d="M69 27h4v9h-4zM85 27h4v9h-4zM71 39h3v2h10v-2h3v3h-2v2H73v-2h-2z"/>
+<path fill="#ffa4b6" d="M62 36h6v2h-6zM90 36h6v2h-6z"/></g>
+<g fill="#fffade">
+ <path class="printer" fill-rule="evenodd" d="M70 23h17v6H70zM66 30h25v11h-3v-5H69v5h-3zM86 32h3v2h-3zM71 38h15v8H71zM74 40h9v1h-9zM74 43h7v1h-7z"/>
+ <path class="wifi" d="M63 29h3v-2h4v-2h5v-1h8v1h5v2h4v2h3v3h-4v-2h-4v-2H71v2h-4v2h-4zM69 35h3v-2h4v-1h6v1h4v2h3v3h-4v-2H73v2h-4zM77 40h4v4h-4z"/>
+ <path class="other" d="M73 23h12v2h3v8h-3v2h-4v3h-4v-6h6v-5h-8v3h-5v-5h3zM77 41h4v4h-4z"/>
+</g>
+<path d="M50 55h7v2h-7zM99 55h9v3h-9zM116 19h3v2h-3zM116 23h3v2h-3zM116 27h3v2h-3zM116 31h3v2h-3z"/>
+<path fill="#a4ff84" d="M101 56h5v1h-5z"/>
+<!-- disk drive -->
+<path fill="#fdf7e1" d="M41 68h82v11H41z"/>
+<path fill="#aba6bd" d="M115 68h8v11h-8zM41 77h74v2H41z"/>
+<path d="M45 71h2v4h-2zM49 71h2v4h-2zM53 71h2v4h-2zM57 71h2v4h-2zM61 71h2v4h-2zM82 71h23v2H82zM108 71h4v4h-4z"/>
+<path fill="#ff855a" d="M109 72h2v2h-2z"/>
+<!-- keyboard and mouse -->
+<path d="M43 84h68v3h2v4h2v4h2v5H36v-5h2v-4h2v-4h3zM130 82h9v2h3v3h2v8h-2v2h-15v-2h-2v-8h2v-3h3z"/>
+<path fill="#fff9de" d="M44 86h66v3h2v4h2v3H39v-3h2v-4h3zM131 84h7v2h2v2h2v6h-15v-6h2v-2h2z"/>
+<path fill="url(#keys)" d="M45 87h64v3H45zM43 90h67v3H43zM41 93h71v2H41z"/>
+<path d="M60 93h26v2H60zM133 84h2v6h-2zM127 89h15v1h-15z"/>
+<path fill="#aaa4c0" d="M39 96h76v2H39zM128 94h13v1h-13z"/>
+<use href="#spark" x="26" y="16" fill="#633bfb"/><use href="#spark" x="144" y="29"/><use href="#spark" x="134" y="48" fill="#fff"/>
+<path fill="#653afa" d="M11 26h4v4h-4zM155 43h3v3h-3zM130 8h3v3h-3z"/>
+</g></svg>
   </div>
+  <div class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Computer Lab A <span>CS–117</span></div>
+</header>
+<main>
+  <form>
+    <div class="top"><div class="tag">Support request</div><button id="example" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v4M8 8h12v13H8zM4 4v13h4M12 13h4m-4 4h4"/></svg> Use example</button></div>
+    <h2>Report an issue</h2>
+    <p>Tell the lab team what went wrong and when.</p>
+    <fieldset>
+      <legend>Issue type</legend>
+      <div class="types">
+        <label><input type="radio" name="issue" value="Computer" checked><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20v14H2zM12 17v4m-5 0h10"/></svg>Computer</span></label>
+        <label><input type="radio" name="issue" value="Printer" ><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 14h12v7H6zM17 11h1"/></svg>Printer</span></label>
+        <label><input type="radio" name="issue" value="Wi-Fi" ><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8 16a6 6 0 0 1 8 0M12 20h.01"/></svg>Wi-Fi</span></label>
+        <label><input type="radio" name="issue" value="Other" ><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H9l-6 4zM8 11h.1M12 11h.1M16 11h.1"/></svg>Other</span></label>
+      </div>
+    </fieldset>
+    <label for="device">Device ID</label>
+    <input id="device" maxlength="20" required pattern="[A-Za-z0-9][A-Za-z0-9.\-]*" placeholder="e.g. D203" aria-describedby="hint">
+    <small id="hint">Check the label on your device. For Wi-Fi, enter your seat number.</small>
+    <div class="line"><label for="details">Description</label><output for="details" id="count">0 / 500</output></div>
+    <textarea id="details" required maxlength="500" rows="4" placeholder="What happened? Include any error message you saw."></textarea>
+    <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3M12 15v2"/></svg> Leave out passwords and personal records.</small>
+    <div class="actions">
+      <button type="submit" id="draft">Open email draft <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+      <button type="submit" id="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h13v13H8zM5 16H3V3h13v2"/></svg> Copy report</button>
+    </div>
+    <p id="feedback" role="status"></p>
+    <textarea id="manual" aria-label="Report to copy" readonly hidden></textarea>
+    <footer>Demo only. Drafts open in your email app for <b>helpdesk@example.org</b>.</footer>
+  </form>
 </main>
 </body>
 </html>

@@ -1,6 +1,6 @@
 const form = document.querySelector('form');
 const device = document.querySelector('#device');
-const issue = document.querySelector('#issue');
+const issue = form.elements.issue;
 const details = document.querySelector('#details');
 const feedback = document.querySelector('#feedback');
 const manual = document.querySelector('#manual');
@@ -8,16 +8,17 @@ const manual = document.querySelector('#manual');
 function resetFeedback() {
   feedback.textContent = '';
   manual.hidden = true;
+  document.querySelector('#count').textContent = details.value.length + ' / 500';
 }
 
 form.addEventListener('input', resetFeedback);
 document.querySelector('#example').onclick = () => {
-  if ((device.value || issue.value || details.value) &&
+  if ((device.value || details.value) &&
       !confirm('Replace your current report with the printer example?')) return;
-  resetFeedback();
   device.value = 'D203';
   issue.value = 'Printer';
-  details.value = document.querySelector('#sample').textContent.trim();
+  details.value = 'At 10:15 am, the printer displayed “Paper jam”. Paper is stuck in the main tray and the status light is blinking.';
+  resetFeedback();
   details.focus();
 };
 

@@ -2,7 +2,7 @@
 
 ## 1. Design
 
-I adapted a Google Stitch layout with a form and a worked example. Students can load the printer example, edit it, then copy the report or open an email draft. The front desk offers a fallback if email is unavailable. A static page needs no login, and a separate stylesheet keeps the instructions easy to edit.
+I adapted a split layout from Google Stitch. On wide screens, the lab illustration sits beside the form. On phones, it moves above the form. Four visible categories make the issue type easy to select. Students can load the printer example, edit it, then copy the report or open an email draft. The front desk offers a fallback if email is unavailable. A static page needs no login, and a separate stylesheet keeps the instructions easy to edit.
 
 ## 2. Browser evidence
 
